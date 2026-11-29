@@ -1,0 +1,1 @@
+Here are all of the versions of this discord bot. There is also a simpler webhook version (not interractive), called ServerWebhook.py
