@@ -1,0 +1,3 @@
+This is the privacy policy of my discord bot:
+-My bot doesn't collect any data. You can check it for anything, since you can view it freely.
+-To make the bot work, you need to bring your own discord token and guild + have a minecraft java edition server. I won't get any of these informations of course, and they won't be collected in any way.
