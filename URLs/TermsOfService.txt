@@ -1,0 +1,3 @@
+These are the Terms of Service for my bot:
+-All of the code can be reused and viewed for free.
+-When using this code, you acknowledge that I wrote this code, and you can share it as long as you mention me as the original creator.
