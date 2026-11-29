@@ -7,3 +7,6 @@ All of the code for this bot is available here, so download it and try it out if
 # How to run the bot ?
 To run the bot, you need to bring your own Token and GUILD_ID. You of course need discord to use it. To get all of these, you need to create a new discord app (new bot).
 The bot needs python3 installed. If you are here, you probably know how to install it.
+
+# Thank you !
+As always, thank you for using my code if you decide to do so. Have a nice day.
